@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+.cache/
+dist/
+build/
+# Data & models
+data/raw/*
+data/processed/*
+!data/raw/.keep
+!data/processed/.keep
+models/*
+!models/.keep
+# Notebooks
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+.idea/
+# MLflow
+mlruns/
